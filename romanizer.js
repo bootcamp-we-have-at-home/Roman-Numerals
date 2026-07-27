@@ -82,4 +82,7 @@ values.forEach( value  => {
  return result; 
 }
 
-module.exports = romanizer;
+// module only exists in Node (Jest); guard so the browser <script> doesn't throw
+if (typeof module !== "undefined") {
+  module.exports = romanizer;
+}
