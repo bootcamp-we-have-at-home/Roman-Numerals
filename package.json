@@ -1,21 +1,15 @@
 {
   "name": "romanizer",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A code-along roman numeral converter solution for teaching test-driven development",
+  "main": "romanizer.js",
   "scripts": {
-    "test": "jest --verbose romanizer.test.js --coverage",
-    "update": "nodemon -q -x 'npm test'",
-    "start": "browser-sync start --no-notify -sf 'index.html, style.css, app.js'"
+    "test": "jest"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "jest": "^25.1.0",
-    "nodemon": "^2.0.2"
-  },
-  "dependencies": {
-    "@types/jest": "^24.9.1"
+    "jest": "^30.4.2"
   }
 }
