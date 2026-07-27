@@ -13,7 +13,7 @@ You can watch me code this on [YouTube](https://youtu.be/7qEXPwG71RI)!
 This repo is the finished solution — read it *after* you have built your own version test-first.
 
 ```sh
-git clone git@github.com:bootcamp-we-have-at-home/Roman-Numerals.git
+git clone https://github.com/bootcamp-we-have-at-home/Roman-Numerals.git
 cd Roman-Numerals
 npm install
 npm test        # all 27 tests pass — this is the completed kata, not the starting point
